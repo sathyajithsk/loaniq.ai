@@ -1,0 +1,21 @@
+.streamlit/secrets.toml
+*.db
+*.db-wal
+*.db-shm
+loaniq_leads_database.xlsx
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# never publish: lead exports, statements, personal data, old backups, editor/dev folders
+loaniq_submissions_datasheet.xlsx
+balancecheck_extracted_statement.txt
+*.backup
+*.channel-backup
+*.bak
+.devcontainer/
+.vscode/
+Pasted text*.txt
+*statement*.pdf
+
